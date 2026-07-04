@@ -1,0 +1,69 @@
+{
+  "id": "example-first-flight",
+<<<<<<< HEAD
+  "schemaVersion": 3,
+  "name": "First flight \u2014 Cambridge",
+=======
+  "schemaVersion": 1,
+  "name": "First flight — Cambridge",
+>>>>>>> 71725a26d13be4fc014ba1a2294f4b7085dbd598
+  "launchSite": "Churchill College sports field, Cambridge, UK",
+  "launchLat": 52.2127,
+  "launchLon": 0.0983,
+  "launchDateTime": "2026-08-15T09:00",
+  "payloadMassKg": 1.1,
+  "balloonType": "1000g",
+  "gasType": "helium",
+  "parachuteType": "medium_1.2m",
+  "targetAscentRate": 5.0,
+  "windSpeed": 12,
+  "windDirection": 250,
+  "notes": "Payload: GPS tracker (RTTY 434.25 MHz), action camera, temp/pressure logger, hand warmers. Recovery car heads towards Newmarket before launch.",
+  "createdAt": "2026-06-01T10:00:00.000Z",
+<<<<<<< HEAD
+  "updatedAt": "2026-06-01T10:00:00.000Z",
+  "train": [
+    {
+      "id": "d4636045-6b18-40f4-baa4-73098d401f89",
+      "kind": "balloon",
+      "balloonType": "1000g",
+      "gasType": "helium"
+    },
+    {
+      "id": "5b717722-397a-423e-80b9-053051f1f41e",
+      "kind": "line",
+      "lengthM": 5
+    },
+    {
+      "id": "9782636c-f629-4a49-9aac-e789ccf04c6f",
+      "kind": "parachute",
+      "parachuteType": "medium_1.2m"
+    },
+    {
+      "id": "0588ce2b-2817-4e41-82d8-18a44eb425e8",
+      "kind": "line",
+      "lengthM": 3
+    },
+    {
+      "id": "972e98e5-65a3-4ca4-bf1e-59ca173b61d2",
+      "kind": "box",
+      "name": "Main payload",
+      "enclosureId": "foam_medium",
+      "batteryId": "aa_lithium",
+      "batteryCount": 6,
+      "components": {
+        "lora_tracker": 1,
+        "gsm_tracker": 1,
+        "bme280": 1,
+        "action_cam": 1,
+        "radar_reflector": 1,
+        "buzzer": 1,
+        "hand_warmer": 2
+      }
+    }
+  ]
+}
+=======
+  "updatedAt": "2026-06-01T10:00:00.000Z"
+}
+>>>>>>> 71725a26d13be4fc014ba1a2294f4b7085dbd598

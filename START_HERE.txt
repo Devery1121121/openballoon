@@ -1,0 +1,37 @@
+================================================
+  OPENBALLOON — HOW TO START IT (the easy way)
+================================================
+
+One-time prep (5 minutes, only ever done once):
+
+  1. Install Python  ->  https://www.python.org/downloads/
+     Windows: TICK THE BOX that says "Add Python to PATH"!
+  2. Install Node.js (LTS)  ->  https://nodejs.org/
+
+Then, every time you want to use OpenBalloon:
+
+  WINDOWS:  double-click   Start OpenBalloon.bat
+  MAC:      double-click   Start OpenBalloon.command
+  LINUX:    double-click   start.sh   (or run ./start.sh)
+
+That's it. It opens in your browser at http://localhost:3000
+
+The VERY FIRST launch downloads everything it needs, so it
+takes 2-3 minutes and needs internet. Every launch after
+that takes a few seconds.
+
+TO STOP IT:
+  Windows: close the two "OpenBalloon" windows it opened.
+  Mac/Linux: close the launcher window (or press Ctrl+C).
+
+MAC ONLY, FIRST TIME: if macOS blocks the file, right-click
+"Start OpenBalloon.command" -> Open -> Open. Only needed once.
+
+WINDOWS ONLY: if double-clicking flashes and vanishes, your
+Python or Node install didn't go on PATH. Reinstall Python
+with the "Add to PATH" box ticked, then try again.
+
+Something else wrong? See the Troubleshooting table in
+README.md, or the logs:
+  Mac/Linux: /tmp/openballoon-backend.log and -frontend.log
+  Windows: the two OpenBalloon windows show live logs.

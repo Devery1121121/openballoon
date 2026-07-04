@@ -1,0 +1,43 @@
+# OpenBalloon - one-command dev environment.
+#   docker compose up --build
+# Frontend: http://localhost:3000   Backend docs: http://localhost:8000/docs
+#
+# Postgres is included but not yet used by the app - accounts and cloud
+# missions arrive in v0.3 (see docs/ROADMAP.md). It's here so the stack
+# doesn't change under you later. Comment it out if you don't want it.
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      - CORS_ORIGINS=http://localhost:3000
+    volumes:
+      - ./backend:/code
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      - POSTGRES_USER=openballoon
+      - POSTGRES_PASSWORD=openballoon_dev
+      - POSTGRES_DB=openballoon
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

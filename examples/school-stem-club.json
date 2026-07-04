@@ -1,0 +1,67 @@
+{
+  "id": "example-school-stem",
+<<<<<<< HEAD
+  "schemaVersion": 3,
+  "name": "STEM club \u2014 lightweight tracker flight",
+=======
+  "schemaVersion": 1,
+  "name": "STEM club — lightweight tracker flight",
+>>>>>>> 71725a26d13be4fc014ba1a2294f4b7085dbd598
+  "launchSite": "School playing field, York, UK",
+  "launchLat": 53.9614,
+  "launchLon": -1.0739,
+  "launchDateTime": "2026-09-20T10:30",
+  "payloadMassKg": 0.45,
+  "balloonType": "600g",
+  "gasType": "helium",
+  "parachuteType": "small_0.9m",
+  "targetAscentRate": 5.0,
+  "windSpeed": 8,
+  "windDirection": 270,
+  "notes": "Minimal payload: LoRa GPS tracker + BME280 sensor + foam box. Students plot telemetry in class afterwards.",
+  "createdAt": "2026-06-01T10:00:00.000Z",
+<<<<<<< HEAD
+  "updatedAt": "2026-06-01T10:00:00.000Z",
+  "train": [
+    {
+      "id": "e7dfd55a-cf5c-4b8d-bff3-56ed1febb20a",
+      "kind": "balloon",
+      "balloonType": "600g",
+      "gasType": "helium"
+    },
+    {
+      "id": "201e6f2f-12d9-4946-9fcd-53a6e0bb9261",
+      "kind": "line",
+      "lengthM": 4
+    },
+    {
+      "id": "6f3c7a3b-50bb-4dd6-8be7-7a120e922b7d",
+      "kind": "parachute",
+      "parachuteType": "small_0.9m"
+    },
+    {
+      "id": "244045a2-d0b9-4637-a5b6-675fbf5000f2",
+      "kind": "line",
+      "lengthM": 2
+    },
+    {
+      "id": "f22ceca9-d220-4e93-9b11-001a6e7f5291",
+      "kind": "box",
+      "name": "Tracker box",
+      "enclosureId": "foam_small",
+      "batteryId": "aa_lithium",
+      "batteryCount": 4,
+      "components": {
+        "lora_tracker": 1,
+        "bme280": 1,
+        "uv_sensor": 1,
+        "radar_reflector": 1,
+        "buzzer": 1
+      }
+    }
+  ]
+}
+=======
+  "updatedAt": "2026-06-01T10:00:00.000Z"
+}
+>>>>>>> 71725a26d13be4fc014ba1a2294f4b7085dbd598

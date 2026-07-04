@@ -1,0 +1,75 @@
+{
+  "id": "example-uni-research",
+<<<<<<< HEAD
+  "schemaVersion": 3,
+  "name": "Research flight \u2014 ozone sonde",
+  "launchSite": "University field station, Aberystwyth, Wales",
+  "launchLat": 52.414,
+  "launchLon": -4.081,
+=======
+  "schemaVersion": 1,
+  "name": "Research flight — ozone sonde",
+  "launchSite": "University field station, Aberystwyth, Wales",
+  "launchLat": 52.4140,
+  "launchLon": -4.0810,
+>>>>>>> 71725a26d13be4fc014ba1a2294f4b7085dbd598
+  "launchDateTime": "2026-10-05T08:00",
+  "payloadMassKg": 2.4,
+  "balloonType": "2000g",
+  "gasType": "hydrogen",
+  "parachuteType": "large_1.5m",
+  "targetAscentRate": 5.0,
+  "windSpeed": 15,
+  "windDirection": 240,
+  "notes": "Ozone sonde + radiosonde + redundant trackers. Hydrogen fill: trained lead, outdoor grounding protocol.",
+  "createdAt": "2026-06-01T10:00:00.000Z",
+<<<<<<< HEAD
+  "updatedAt": "2026-06-01T10:00:00.000Z",
+  "train": [
+    {
+      "id": "8fbc688d-bde6-4b8d-a6b8-c9287aeb162f",
+      "kind": "balloon",
+      "balloonType": "2000g",
+      "gasType": "hydrogen"
+    },
+    {
+      "id": "3bdc0b00-e5a1-4422-8e2e-ce9dde3faffe",
+      "kind": "line",
+      "lengthM": 8
+    },
+    {
+      "id": "76fccacf-c398-4da8-9af6-c1d38c6e18bd",
+      "kind": "parachute",
+      "parachuteType": "large_1.5m"
+    },
+    {
+      "id": "c47a5856-bf1a-43ba-be29-156d37b3ea2a",
+      "kind": "line",
+      "lengthM": 4
+    },
+    {
+      "id": "34d6b5b9-cec2-4a45-9038-07dec0b72cd7",
+      "kind": "box",
+      "name": "Science payload",
+      "enclosureId": "foam_large",
+      "batteryId": "aa_lithium",
+      "batteryCount": 10,
+      "components": {
+        "rtty_tracker": 1,
+        "sat_tracker": 1,
+        "ozone_sensor": 1,
+        "geiger": 1,
+        "ext_thermistor": 1,
+        "imu": 1,
+        "pi_cam": 1,
+        "radar_reflector": 1,
+        "led_strobe": 1,
+        "hand_warmer": 3
+      }
+    }
+  ]
+}
+=======
+  "updatedAt": "2026-06-01T10:00:00.000Z"
+}
+>>>>>>> 71725a26d13be4fc014ba1a2294f4b7085dbd598
